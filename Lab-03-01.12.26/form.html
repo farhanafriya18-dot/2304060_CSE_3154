@@ -1,0 +1,350 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Course Registration Form</title>
+
+    <style>
+        body {
+            font-family: "Times New Roman", serif;
+            background-color: #f2f2f2;
+            margin: 0;
+            padding: 20px;
+        }
+
+        .container {
+            width: 210mm;
+            min-height: 297mm;
+            background: white;
+            margin: auto;
+            padding: 25mm 20mm;
+            box-sizing: border-box;
+        }
+
+        .header {
+            text-align: center;
+            line-height: 1.3;
+        }
+
+        .header p {
+            margin: 0;
+        }
+
+        .header h3 {
+            margin: 2px 0;
+            font-size: 17px;
+        }
+
+        .header h4 {
+            margin: 2px 0 30px;
+            font-size: 16px;
+        }
+
+        .info {
+            margin-top: 20px;
+            line-height: 2.2;
+        }
+
+        input {
+            border: none;
+            border-bottom: 1px dotted black;
+            font-family: "Times New Roman", serif;
+            font-size: 14px;
+            outline: none;
+            background: transparent;
+        }
+
+        .roll {
+            width: 120px;
+        }
+
+        .reg {
+            width: 140px;
+        }
+
+        .name {
+            width: 90%;
+        }
+
+        .credit {
+            width: 100px;
+        }
+
+        .backlog {
+            width: 98%;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 10px;
+            font-size: 14px;
+        }
+
+        th, td {
+            border: 1px solid gray;
+            padding: 4px 8px;
+        }
+
+        th {
+            font-weight: normal;
+            text-align: center;
+        }
+
+        td:nth-child(1) {
+            width: 23%;
+        }
+
+        td:nth-child(2) {
+            width: 62%;
+        }
+
+        td:nth-child(3) {
+            width: 15%;
+            text-align: center;
+        }
+
+        .backlog-table {
+            height: 50px;
+        }
+
+        .total {
+            text-align: right;
+        }
+
+        .comment {
+            margin-top: 15px;
+        }
+
+        textarea {
+            width: 100%;
+            height: 65px;
+            border: none;
+            border-bottom: 1px dotted black;
+            resize: none;
+            font-family: "Times New Roman", serif;
+            font-size: 14px;
+            outline: none;
+        }
+
+        .signatures {
+            display: flex;
+            justify-content: space-between;
+            margin-top: 60px;
+            gap: 15px;
+        }
+
+        .signatures input {
+            width: 100%;
+            text-align: center;
+        }
+
+        .signatures div {
+            width: 33%;
+            text-align: center;
+        }
+
+        .date {
+            margin-top: 25px;
+        }
+
+        .date input {
+            width: 130px;
+        }
+
+        .note {
+            margin-top: 15px;
+        }
+
+        @media print {
+            body {
+                background: white;
+                padding: 0;
+            }
+
+            .container {
+                margin: 0;
+                box-shadow: none;
+            }
+
+            input, textarea {
+                color: black;
+            }
+        }
+
+    </style>
+</head>
+
+<body>
+
+<div class="container">
+
+    <div class="header">
+        <p>“Heaven's Light is Our Guide”</p>
+
+        <p>RAJSHAHI UNIVERSITY OF ENGINEERING & TECHNOLOGY, BANGLADESH</p>
+
+        <p><i><u>Course Registration/Course Adjustment Form</u></i></p>
+
+        <h3>Department of Electronics & Telecommunication Engineering</h3>
+    </div>
+
+    <div class="info">
+
+        Roll No. <input type="text" class="roll">
+
+        Registration No with Session
+        <input type="text" class="reg"> /2023-2024.
+
+        <br>
+
+        Name:
+        <input type="text" class="name">
+
+        <br>
+
+        Academic session with Semester:
+        2023-2024 (3<sup>rd</sup>/ODD).
+
+        Previously earned credit:
+        <input type="number" class="credit" step="0.25">
+
+    </div>
+
+    <table>
+        <tr>
+            <td style="width: 23%;">
+                Course No of<br>Backlog courses
+            </td>
+
+            <td class="backlog-table">
+                <input type="text" class="backlog">
+            </td>
+        </tr>
+    </table>
+
+    <p>Courses to be registered in this semester:</p>
+
+    <table>
+        <tr>
+            <th>Course No.</th>
+            <th>Course Title</th>
+            <th>Credit</th>
+        </tr>
+
+        <tr>
+            <td>ETE 3111</td>
+            <td>Digital Communication</td>
+            <td>3.00</td>
+        </tr>
+
+        <tr>
+            <td>ETE 3112</td>
+            <td>Sessional Based on ETE 3111</td>
+            <td>0.75</td>
+        </tr>
+
+        <tr>
+            <td>ETE 3113</td>
+            <td>Microwave Engineering</td>
+            <td>3.00</td>
+        </tr>
+
+        <tr>
+            <td>ETE 3114</td>
+            <td>Sessional Based on ETE 3113</td>
+            <td>0.75</td>
+        </tr>
+
+        <tr>
+            <td>ETE 3115</td>
+            <td>Numerical Methods in Engineering</td>
+            <td>3.00</td>
+        </tr>
+
+        <tr>
+            <td>ETE 3116</td>
+            <td>Sessional Based on ETE 3115</td>
+            <td>0.75</td>
+        </tr>
+
+        <tr>
+            <td>ETE 3117</td>
+            <td>Control System</td>
+            <td>3.00</td>
+        </tr>
+
+        <tr>
+            <td>ETE 3118</td>
+            <td>Sessional Based on ETE 3117</td>
+            <td>0.75</td>
+        </tr>
+
+        <tr>
+            <td>EEE 3153</td>
+            <td>Power System</td>
+            <td>3.00</td>
+        </tr>
+
+        <tr>
+            <td>EEE 3154</td>
+            <td>Sessional Based on EEE 3153</td>
+            <td>0.75</td>
+        </tr>
+
+        <tr>
+            <td>CSE 3154</td>
+            <td>Web Programming</td>
+            <td>1.50</td>
+        </tr>
+
+        <tr>
+            <td colspan="2" class="total">Total Credit of this Semester</td>
+            <td>20.25</td>
+        </tr>
+    </table>
+
+    <div class="comment">
+
+        Adviser's Comment (if any)
+
+        <br><br>
+
+        <textarea></textarea>
+
+    </div>
+
+    <div class="signatures">
+
+        <div>
+            <input type="text">
+            <u>Signature of the Student</u>
+        </div>
+
+        <div>
+            <input type="text">
+            <u>Signature of the Adviser</u>
+        </div>
+
+        <div>
+            <input type="text">
+            <u>Signature of the Controller</u>
+        </div>
+
+    </div>
+
+    <div class="date">
+        Date:
+        <input type="date">
+    </div>
+
+    <p class="note">
+        Students are asked to cross out the irrelevant Terms.
+    </p>
+
+</div>
+
+</body>
+</html>

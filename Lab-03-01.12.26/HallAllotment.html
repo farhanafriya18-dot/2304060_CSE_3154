@@ -1,0 +1,296 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>RUET Hall Allotment Form</title>
+<style>
+* {box-sizing: border-box;}
+body {font-family: "Times New Roman", serif; background: #eee; margin: 20px; color: #000;}
+.container {width: 210mm; min-height: 297mm; background: white; margin: auto; padding: 18mm 20mm;}
+.header {text-align: center; line-height: 1.4;}
+.header h3 {margin: 4px;}
+.header p {margin: 3px;}
+.header h4 {margin: 15px;}
+.section-title {font-weight: bold; font-size: 16px; margin: 20px 0 10px; border-bottom: 1px solid black; padding-bottom: 4px;}
+.form-row {display: flex; gap: 15px; margin-bottom: 12px;}
+.field {flex: 1; min-width: 0;}
+label {display: block; font-size: 14px; margin-bottom: 4px;}
+input, select {width: 100%; padding: 7px; border: 1px solid #777; font-family: "Times New Roman"; font-size: 14px;}
+input[type="radio"] {width: auto;}
+.gender {display: flex; gap: 20px; padding: 7px 0;}
+.gender label {display: inline;}
+textarea {width: 100%; height: 60px; padding: 7px; border: 1px solid #777;}
+.declaration {font-size: 14px; line-height: 1.6; margin-top: 20px;}
+.buttons {text-align: center; margin: 25px;}
+button {padding: 10px 25px; border: none; background: #173d69; color: white; cursor: pointer; font-size: 15px;}
+@media print {
+body {background: white; margin: 0;}
+.container {width: 100%; padding: 15mm;}
+.buttons {display: none;}
+}
+@media screen and (max-width: 750px) {
+.container {width: 100%; padding: 15px;}
+.form-row {flex-wrap: wrap;}
+}
+</style>
+</head>
+<body>
+
+<div class="container">
+
+<div class="header">
+<p><i>"Heaven's Light is Our Guide"</i></p>
+<h3>RAJSHAHI UNIVERSITY OF ENGINEERING & TECHNOLOGY</h3>
+<p>Rajshahi, Bangladesh</p>
+<h4><u>APPLICATION FORM FOR HALL SEAT ALLOTMENT</u></h4>
+</div>
+
+<p>Application ID: <input type="text" style="width:150px;">
+Academic Session: <input type="text" style="width:130px;" placeholder="2023-2024"></p>
+
+<div class="section-title">1. PERSONAL INFORMATION</div>
+
+<div class="form-row">
+<div class="field">
+<label>Full Name</label>
+<input type="text" placeholder="Enter your name" required>
+</div>
+<div class="field">
+<label>Father's Name</label>
+<input type="text" required>
+</div>
+</div>
+
+<div class="form-row">
+<div class="field">
+<label>Mother's Name</label>
+<input type="text">
+</div>
+<div class="field">
+<label>Date of Birth</label>
+<input type="date">
+</div>
+</div>
+
+<div class="form-row">
+<div class="field">
+<label>Gender</label>
+<div class="gender">
+<label><input type="radio" name="gender" required> Male</label>
+<label><input type="radio" name="gender"> Female</label>
+</div>
+</div>
+<div class="field">
+<label>Mobile Number</label>
+<input type="tel" placeholder="01XXXXXXXXX">
+</div>
+</div>
+
+<div class="section-title">2. ACADEMIC INFORMATION (RUET)</div>
+
+<div class="form-row">
+<div class="field">
+<label>University Roll</label>
+<input type="text">
+</div>
+<div class="field">
+<label>Registration Number</label>
+<input type="text">
+</div>
+</div>
+
+<div class="form-row">
+<div class="field">
+<label>Department</label>
+<select>
+<option>Select Department</option>
+<option>ETE</option>
+<option>EEE</option>
+<option>CSE</option>
+<option>ME</option>
+<option>CE</option>
+</select>
+</div>
+<div class="field">
+<label>Current Year</label>
+<select>
+<option>Select Year</option>
+<option>1st Year</option>
+<option>2nd Year</option>
+<option>3rd Year</option>
+<option>4th Year</option>
+</select>
+</div>
+</div>
+
+<div class="form-row">
+<div class="field">
+<label>Current Semester</label>
+<select>
+<option>Select Semester</option>
+<option>Odd</option>
+<option>Even</option>
+</select>
+</div>
+<div class="field">
+<label>Current CGPA</label>
+<input type="number" min="0" max="4" step="0.01" placeholder="e.g. 3.50">
+</div>
+</div>
+
+<div class="section-title">3. SSC AND HSC INFORMATION</div>
+
+<div class="form-row">
+<div class="field">
+<label>SSC GPA</label>
+<input type="number" min="0" max="5" step="0.01">
+</div>
+<div class="field">
+<label>SSC Passing Year</label>
+<input type="number" placeholder="Year">
+</div>
+</div>
+
+<div class="form-row">
+<div class="field">
+<label>HSC GPA</label>
+<input type="number" min="0" max="5" step="0.01">
+</div>
+<div class="field">
+<label>HSC Passing Year</label>
+<input type="number" placeholder="Year">
+</div>
+</div>
+
+<div class="section-title">4. PRESENT ADDRESS</div>
+
+<div class="form-row">
+<div class="field">
+<label>Village / Road</label>
+<input type="text">
+</div>
+<div class="field">
+<label>District</label>
+<input type="text">
+</div>
+</div>
+
+<div class="form-row">
+<div class="field">
+<label>Upazila</label>
+<input type="text">
+</div>
+<div class="field">
+<label>Division</label>
+<input type="text">
+</div>
+</div>
+
+<div class="section-title">5. PERMANENT ADDRESS</div>
+
+<div class="form-row">
+<div class="field">
+<label>Village / Road</label>
+<input type="text">
+</div>
+<div class="field">
+<label>District</label>
+<input type="text">
+</div>
+</div>
+
+<div class="form-row">
+<div class="field">
+<label>Upazila</label>
+<input type="text">
+</div>
+<div class="field">
+<label>Division</label>
+<input type="text">
+</div>
+</div>
+
+<div class="section-title">6. GUARDIAN INFORMATION</div>
+
+<div class="form-row">
+<div class="field">
+<label>Guardian's Name</label>
+<input type="text">
+</div>
+<div class="field">
+<label>Relationship</label>
+<input type="text" placeholder="Father / Mother">
+</div>
+</div>
+
+<div class="form-row">
+<div class="field">
+<label>Guardian's Mobile Number</label>
+<input type="tel">
+</div>
+<div class="field">
+<label>Occupation</label>
+<input type="text">
+</div>
+</div>
+
+<div class="section-title">7. HALL ALLOTMENT INFORMATION</div>
+
+<div class="form-row">
+<div class="field">
+<label>Preferred Hall</label>
+<select>
+<option>Select Hall</option>
+<option>Shahid President Ziaur Rahman Hall</option>
+<option>Bangabandhu Sheikh Mujibur Rahman Hall</option>
+<option>Shahid Abdul Hamid Hall</option>
+<option>Shahid Shahidul Islam Hall</option>
+<option>Selim Hall</option>
+</select>
+</div>
+<div class="field">
+<label>Room Preference</label>
+<select>
+<option>Select Preference</option>
+<option>Single Room</option>
+<option>Double Sharing</option>
+<option>Multiple Sharing</option>
+<option>Any Available Room</option>
+</select>
+</div>
+</div>
+
+<label>Reason for Applying</label>
+<textarea placeholder="Write your reason here..."></textarea>
+
+<div class="section-title">8. DECLARATION</div>
+
+<div class="declaration">
+I hereby declare that all the information provided in this application form is true and correct to the best of my knowledge.
+<br><br>
+<label><input type="checkbox" required style="width:auto;"> I agree with the above declaration.</label>
+</div>
+
+<div style="display:flex; justify-content:space-between; margin-top:50px; text-align:center; gap:30px;">
+<div style="width:45%;">
+<input type="text" style="border:none; border-bottom:1px dotted black;">
+<p>Signature of Applicant</p>
+</div>
+<div style="width:45%;">
+<input type="date">
+<p>Date</p>
+</div>
+</div>
+
+</div>
+
+<div class="buttons">
+<button onclick="window.print()">Print Form</button>
+<button onclick="document.querySelectorAll('input, select, textarea').forEach(e => {if(e.type !== 'button') e.value='';})">Reset</button>
+</div>
+
+</body>
+</html>
+
